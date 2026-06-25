@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920, height=1080">
+    <title>VisionGuard AI - FYP Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Scanline overlay -->
+    <div class="scanline-overlay"></div>
+
+    <!-- Progress bar -->
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+    <!-- SLIDE 1: Cinematic Intro -->
+    <section class="slide slide-intro" id="slide1">
+        <div class="particle-field" id="particles1"></div>
+        <div class="intro-content">
+            <div class="glitch-container">
+                <div class="logo-glow"></div>
+                <img src="assets/hero.png" alt="VisionGuard AI" class="hero-logo">
+            </div>
+            <div class="tagline">
+                <span class="tag-word" style="--i:0">Real-Time</span>
+                <span class="tag-word" style="--i:1">AI-Powered</span>
+                <span class="tag-word" style="--i:2">Surveillance</span>
+            </div>
+            <div class="subtitle-line">Intelligent Threat Detection • Instant Alerts • Forensic Evidence</div>
+        </div>
+    </section>
+
+    <!-- SLIDE 2: The Problem -->
+    <section class="slide slide-problem" id="slide2">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>The Problem</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="problem-grid">
+            <div class="problem-card" style="--delay:0.2s">
+                <div class="problem-icon">🔫</div>
+                <div class="problem-stat">2,500+</div>
+                <div class="problem-text">Active shooter incidents globally each year</div>
+            </div>
+            <div class="problem-card" style="--delay:0.5s">
+                <div class="problem-icon">🔥</div>
+                <div class="problem-stat">1.3M</div>
+                <div class="problem-text">Fire incidents reported annually in the US alone</div>
+            </div>
+            <div class="problem-card" style="--delay:0.8s">
+                <div class="problem-icon">⚠️</div>
+                <div class="problem-stat">60%</div>
+                <div class="problem-text">Of critical events go undetected by human operators</div>
+            </div>
+        </div>
+        <div class="problem-conclusion">
+            <p>Traditional CCTV systems rely on <span class="highlight-red">human monitoring</span> — which fails at scale.</p>
+            <p class="solution-tease">What if AI could watch <span class="highlight-cyan">every feed, every second?</span></p>
+        </div>
+    </section>
+
+    <!-- SLIDE 3: Our Solution -->
+    <section class="slide slide-solution" id="slide3">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>Our Solution</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="solution-content">
+            <div class="solution-image">
+                <img src="assets/dashboard.png" alt="VisionGuard Dashboard">
+                <div class="image-glow"></div>
+            </div>
+            <div class="solution-features">
+                <div class="feature-item" style="--delay:0.3s">
+                    <div class="feature-icon">🧠</div>
+                    <div class="feature-text">
+                        <h3>AI-Powered Detection</h3>
+                        <p>ONNX-based models detect weapons, fire & fallen persons in real-time</p>
+                    </div>
+                </div>
+                <div class="feature-item" style="--delay:0.6s">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-text">
+                        <h3>CPU-Optimized</h3>
+                        <p>Runs on standard hardware — no expensive GPU required</p>
+                    </div>
+                </div>
+                <div class="feature-item" style="--delay:0.9s">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-text">
+                        <h3>Instant Multi-Channel Alerts</h3>
+                        <p>WhatsApp, Email & SMS notifications within seconds</p>
+                    </div>
+                </div>
+                <div class="feature-item" style="--delay:1.2s">
+                    <div class="feature-icon">🎬</div>
+                    <div class="feature-text">
+                        <h3>Forensic Evidence</h3>
+                        <p>Auto-records clips with 10s pre-event context via ring buffer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 4: AI Detection -->
+    <section class="slide slide-detection" id="slide4">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>AI Detection Models</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="detection-showcase">
+            <img src="assets/detection.png" alt="Detection Demo" class="detection-image">
+            <div class="detection-cards">
+                <div class="det-card weapon" style="--delay:0.3s">
+                    <div class="det-badge">CRITICAL</div>
+                    <h3>🔫 Weapon Detection</h3>
+                    <div class="det-bar"><div class="det-fill" style="--width:96%;--color:#ff4444">96%</div></div>
+                    <p>YOLOv11 • ONNX Runtime</p>
+                </div>
+                <div class="det-card fire" style="--delay:0.6s">
+                    <div class="det-badge orange">HIGH</div>
+                    <h3>🔥 Fire Detection</h3>
+                    <div class="det-bar"><div class="det-fill" style="--width:94%;--color:#ff8c00">94%</div></div>
+                    <p>YOLOv11 • ONNX Runtime</p>
+                </div>
+                <div class="det-card fall" style="--delay:0.9s">
+                    <div class="det-badge yellow">MEDIUM</div>
+                    <h3>🚨 Fall Detection</h3>
+                    <div class="det-bar"><div class="det-fill" style="--width:91%;--color:#ffd700">91%</div></div>
+                    <p>YOLOv11 • ONNX Runtime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 5: Architecture -->
+    <section class="slide slide-arch" id="slide5">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>System Architecture</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="arch-content">
+            <img src="assets/architecture.png" alt="Architecture" class="arch-image">
+            <div class="arch-highlights">
+                <div class="arch-item" style="--delay:0.3s">
+                    <span class="arch-num">8+</span>
+                    <span class="arch-label">Microservices</span>
+                </div>
+                <div class="arch-item" style="--delay:0.5s">
+                    <span class="arch-num">Redis</span>
+                    <span class="arch-label">Event Streams</span>
+                </div>
+                <div class="arch-item" style="--delay:0.7s">
+                    <span class="arch-num">Docker</span>
+                    <span class="arch-label">Orchestration</span>
+                </div>
+                <div class="arch-item" style="--delay:0.9s">
+                    <span class="arch-num">/dev/shm</span>
+                    <span class="arch-label">Zero-Copy Frames</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 6: Alert System -->
+    <section class="slide slide-alerts" id="slide6">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>Enterprise Alert Pipeline</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="alert-content">
+            <img src="assets/alerts.png" alt="Alert System" class="alert-image">
+        </div>
+    </section>
+
+    <!-- SLIDE 7: Tech Stack -->
+    <section class="slide slide-tech" id="slide7">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>Technology Stack</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="tech-content">
+            <img src="assets/techstack.png" alt="Tech Stack" class="tech-image">
+        </div>
+    </section>
+
+    <!-- SLIDE 8: Key Metrics -->
+    <section class="slide slide-metrics" id="slide8">
+        <div class="slide-header">
+            <div class="header-line"></div>
+            <h2>Performance Metrics</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="metrics-grid">
+            <div class="metric-card" style="--delay:0.2s">
+                <div class="metric-value" data-target="15000">0</div>
+                <div class="metric-unit">+</div>
+                <div class="metric-label">Lines of Code</div>
+            </div>
+            <div class="metric-card" style="--delay:0.4s">
+                <div class="metric-value" data-target="8">0</div>
+                <div class="metric-unit">+</div>
+                <div class="metric-label">Microservices</div>
+            </div>
+            <div class="metric-card" style="--delay:0.6s">
+                <div class="metric-value" data-target="3">0</div>
+                <div class="metric-unit"></div>
+                <div class="metric-label">AI Models (ONNX)</div>
+            </div>
+            <div class="metric-card" style="--delay:0.8s">
+                <div class="metric-value" data-target="95">0</div>
+                <div class="metric-unit">%</div>
+                <div class="metric-label">Detection Accuracy</div>
+            </div>
+            <div class="metric-card" style="--delay:1.0s">
+                <div class="metric-value special">&lt;2s</div>
+                <div class="metric-unit"></div>
+                <div class="metric-label">Alert Latency</div>
+            </div>
+            <div class="metric-card" style="--delay:1.2s">
+                <div class="metric-value special">CPU</div>
+                <div class="metric-unit">Only</div>
+                <div class="metric-label">No GPU Required</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 9: Team & Closing -->
+    <section class="slide slide-closing" id="slide9">
+        <div class="particle-field" id="particles2"></div>
+        <div class="closing-content">
+            <img src="assets/hero.png" alt="VisionGuard AI" class="closing-logo">
+            <h2 class="closing-title">VisionGuard AI</h2>
+            <p class="closing-subtitle">Protecting What Matters — Powered by Intelligence</p>
+            <div class="team-section">
+                <h3>Project Team</h3>
+                <div class="team-names">
+                    <span class="team-member">Muhammad Bilal Raza</span>
+                    <span class="team-divider">•</span>
+                    <span class="team-member">Muhammad Salman</span>
+                </div>
+                <p class="supervisor">Supervisor: [Your Supervisor Name]</p>
+                <p class="university">Final Year Project — 2026</p>
+            </div>
+            <div class="closing-tagline">Thank You</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
